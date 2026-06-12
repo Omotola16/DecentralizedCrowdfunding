@@ -98,3 +98,9 @@ test/
 script/
 
 * DeployCrowdfunding.s.sol
+
+## Sepolia Deployment
+
+Crowdfunding: https://sepolia.etherscan.io/address/0x754D7c1B9E5463AB8e3623223fdB885919e84310
+
+ContributionNFT: https://sepolia.etherscan.io/address/0xD78d63F9D720dF755cbB979A46636e87879F1DFC
